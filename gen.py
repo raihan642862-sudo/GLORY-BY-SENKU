@@ -34,7 +34,7 @@ SharedCookie = (
 )
 
 # ─── Bio (auto-set on every account) ───
-_DEFAULT_BIO = "[b][c]DM ME FOR GLORY BOT\nNO-９６９１１８１４８８"
+_DEFAULT_BIO = "[b][c]DM ME FOR GUILD BOT\nWP-８１１５１９５５１５"
 
 UserAgents = [
     "GarenaMSDK/4.0.42(RMX3710 ;Android 15;hi;IND;app 2.132.1 2019118525;)",

@@ -96,7 +96,7 @@ os.makedirs(TEMPLATES_DIR, exist_ok=True)
 os.makedirs(ASSETS_DIR, exist_ok=True)
 
 TOKEN_CACHE_TTL = 1200
-ADMIN_PASSWORD = os.environ.get("ADMIN_PASSWORD", "SENKU")
+ADMIN_PASSWORD = os.environ.get("ADMIN_PASSWORD", "SEN-KU")
 
 # Battle Royale Configuration (Strictly BR Mode)
 BR_MODE_ID = 1
