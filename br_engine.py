@@ -218,7 +218,7 @@ def _gen_veraddr():
     Ver = d['latest_release_version']
     LoginBp = d['server_url'].replace(bytes([_x ^ 83 for _x in [59, 39, 39, 35, 32, 105, 124, 124]]).decode('utf-8'), '').replace(bytes([_x ^ 83 for _x in [59, 39, 39, 35, 105, 124, 124]]).decode('utf-8'), '').rstrip(bytes([_x ^ 83 for _x in [124]]).decode('utf-8'))
     return (Ver, Ob, LoginBp)
-GEN_NAME_PREFIX = 'SENKU_'
+GEN_NAME_PREFIX = 'Saurabh_'
 
 def _gen_name():
     chars = string.ascii_lowercase + string.digits
